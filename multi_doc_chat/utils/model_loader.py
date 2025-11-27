@@ -1,0 +1,104 @@
+import os
+import sys
+import json
+from dotenv import load_dotenv
+from multi_doc_chat.utils.config_loader import load_config
+from langchain_google_genai import GoogleGenerativeAIEmbeddings, ChatGoogleGenerativeAI
+from langchain_groq import ChatGroq
+from multi_doc_chat.logger import GLOBAL_LOGGER as log
+from multi_doc_chat.exception.custom_exception import DocumentPortalException
+from langchain_community.embeddings import HuggingFaceEmbeddings
+from transformers import pipeline
+from langchain_community.llms import HuggingFacePipeline
+from transformers import pipeline
+
+
+class ModelLoader:
+    """
+    Loads embedding models and LLMs based on config and environment.
+    """
+
+    def __init__(self):
+        if os.getenv("ENV", "local").lower() != "production":
+            load_dotenv()
+            log.info("Running in LOCAL mode: .env loaded")
+        else:
+            log.info("Running in PRODUCTION mode")
+
+        #self.api_key_mgr = ApiKeyManager()
+        self.config = load_config()
+        #log.info("YAML config loaded", config_keys=list(self.config.keys()))
+        log.info("YAML config loaded")
+
+
+    def load_embeddings(self):
+        """
+        Load and return embedding model from Google Generative AI.
+        """
+        try:
+            model_name = self.config["embedding_model"]["model_name"]
+            log.info("Loading embedding model", model=model_name)
+            return HuggingFaceEmbeddings(
+                #model_name="sentence-transformers/all-MiniLM-L6-v2",
+                model_name="sentence-transformers/paraphrase-albert-small-v2",
+                model_kwargs={'device': 'cuda'} ) # Forcer CPU  #type: ignore
+        except Exception as e:
+            log.error("Error loading embedding model", error=str(e))
+            raise DocumentPortalException("Failed to load embedding model", sys)
+
+    def load_llm(self):
+        """
+        Load and return the configured LLM model.
+        """
+        llm_block = self.config["llm"]
+        provider_key = os.getenv("LLM_PROVIDER", "google")
+        provider_key = "zephyr"
+
+
+        llm_config = llm_block[provider_key]
+        provider = llm_config.get("provider")
+        model_name = llm_config.get("model_name")
+        temperature = llm_config.get("temperature", 0.2)
+        max_tokens = llm_config.get("max_output_tokens", 2048)
+
+        log.info("Loading LLM", provider=provider, model=model_name)
+
+        if provider == "google":
+            return ChatGoogleGenerativeAI(
+                model=model_name,
+                google_api_key=self.api_key_mgr.get("GOOGLE_API_KEY"),
+                temperature=temperature,
+                max_output_tokens=max_tokens
+            )
+
+        elif provider == "HuggingFaceH4":
+            llm_pipeline = pipeline("text2text-generation", model=model_name, device="cuda", max_length=1000)
+            return HuggingFacePipeline(pipeline=llm_pipeline)
+
+        # elif provider == "openai":
+        #     return ChatOpenAI(
+        #         model=model_name,
+        #         api_key=self.api_key_mgr.get("OPENAI_API_KEY"),
+        #         temperature=temperature,
+        #         max_tokens=max_tokens
+        #     )
+
+        else:
+            log.error("Unsupported LLM provider", provider=provider)
+            raise ValueError(f"Unsupported LLM provider: {provider}")
+
+
+if __name__ == "__main__":
+    loader = ModelLoader()
+
+    # Test Embedding
+    embeddings = loader.load_embeddings()
+    print(f"Embedding Model Loaded: {embeddings}")
+    result = embeddings.embed_query("Hello, how are you?")
+    print(f"Embedding Result: {result}")
+
+    # Test LLM
+    llm = loader.load_llm()
+    print(f"LLM Loaded: {llm}")
+    result = llm.invoke("Hello, how are you?")
+    print(f"LLM Result: {result.content}")

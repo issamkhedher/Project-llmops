@@ -1,0 +1,25 @@
+{"timestamp": "2025-11-25T16:40:02.419509Z", "level": "info", "event": "Running in LOCAL mode: .env loaded"}
+{"timestamp": "2025-11-25T16:40:02.423174Z", "level": "info", "event": "YAML config loaded"}
+{"session_id": "session_20251125_174002_91c4b718", "temp_dir": "data/session_20251125_174002_91c4b718", "faiss_dir": "faiss_index/session_20251125_174002_91c4b718", "sessionized": true, "timestamp": "2025-11-25T16:40:02.423716Z", "level": "info", "event": "ChatIngestor initialized"}
+{"uploaded": "agentic-ai-1.txt", "saved_as": "data/session_20251125_174002_91c4b718/c4d8b1fb.txt", "timestamp": "2025-11-25T16:40:02.424297Z", "level": "info", "event": "File saved for ingestion"}
+{"count": 1, "timestamp": "2025-11-25T16:40:02.424606Z", "level": "info", "event": "Documents loaded"}
+{"chunks": 4, "chunk_size": 1000, "overlap": 200, "timestamp": "2025-11-25T16:40:02.425216Z", "level": "info", "event": "Documents split"}
+{"model": "sentence-transformers/paraphrase-albert-small-v2", "timestamp": "2025-11-25T16:40:02.425488Z", "level": "info", "event": "Loading embedding model"}
+Load pretrained SentenceTransformer: sentence-transformers/paraphrase-albert-small-v2
+Loading faiss with AVX2 support.
+Successfully loaded faiss with AVX2 support.
+{"added": 1, "index": "faiss_index/session_20251125_174002_91c4b718", "timestamp": "2025-11-25T16:40:05.119409Z", "level": "info", "event": "FAISS index updated"}
+{"k": 5, "fetch_k": 20, "lambda_mult": 0.5, "timestamp": "2025-11-25T16:40:05.119694Z", "level": "info", "event": "Using MMR search"}
+{"timestamp": "2025-11-25T16:42:53.165051Z", "level": "info", "event": "Running in LOCAL mode: .env loaded"}
+{"timestamp": "2025-11-25T16:42:53.168908Z", "level": "info", "event": "YAML config loaded"}
+{"provider": "HuggingFaceH4", "model": "HuggingFaceH4/zephyr-7b-beta", "timestamp": "2025-11-25T16:42:53.169133Z", "level": "info", "event": "Loading LLM"}
+{"session_id": "session_20251125_174002_91c4b718", "timestamp": "2025-11-25T16:42:54.243250Z", "level": "info", "event": "LLM loaded successfully"}
+{"session_id": "session_20251125_174002_91c4b718", "timestamp": "2025-11-25T16:42:54.243429Z", "level": "info", "event": "ConversationalRAG initialized"}
+{"timestamp": "2025-11-25T16:42:54.244219Z", "level": "info", "event": "Running in LOCAL mode: .env loaded"}
+{"timestamp": "2025-11-25T16:42:54.246475Z", "level": "info", "event": "YAML config loaded"}
+{"model": "sentence-transformers/paraphrase-albert-small-v2", "timestamp": "2025-11-25T16:42:54.246590Z", "level": "info", "event": "Loading embedding model"}
+Load pretrained SentenceTransformer: sentence-transformers/paraphrase-albert-small-v2
+{"session_id": "session_20251125_174002_91c4b718", "timestamp": "2025-11-25T16:42:56.468779Z", "level": "info", "event": "LCEL graph built successfully"}
+{"index_path": "faiss_index/session_20251125_174002_91c4b718", "index_name": "index", "search_type": "mmr", "k": 5, "fetch_k": 20, "lambda_mult": 0.5, "session_id": "session_20251125_174002_91c4b718", "timestamp": "2025-11-25T16:42:56.477195Z", "level": "info", "event": "FAISS retriever loaded successfully"}
+{"error": "1 validation error for ChatAnswer\nanswer\n  String should have at most 4096 characters [type=string_too_long, input_value=\"System: Answer the quest...and an action function.\", input_type=str]\n    For further information visit https://errors.pydantic.dev/2.12/v/string_too_long", "timestamp": "2025-11-25T16:55:48.385944Z", "level": "error", "event": "Invalid chat answer"}
+{"error": "Error in [/home/issam/PycharmProjects/Project-llmops/.venv/lib/python3.10/site-packages/pydantic/main.py] at line [250] | Message: Invalid chat answer\nTraceback:\nTraceback (most recent call last):\n  File \"/home/issam/PycharmProjects/Project-llmops/multi_doc_chat/src/document_chat/retrieval.py\", line 133, in invoke\n    validated = ChatAnswer(answer=str(answer))\n  File \"/home/issam/PycharmProjects/Project-llmops/.venv/lib/python3.10/site-packages/pydantic/main.py\", line 250, in __init__\n    validated_self = self.__pydantic_validator__.validate_python(data, self_instance=self)\npydantic_core._pydantic_core.ValidationError: 1 validation error for ChatAnswer\nanswer\n  String should have at most 4096 characters [type=string_too_long, input_value=\"System: Answer the quest...and an action function.\", input_type=str]\n    For further information visit https://errors.pydantic.dev/2.12/v/string_too_long\n", "timestamp": "2025-11-25T16:55:48.386904Z", "level": "error", "event": "Failed to invoke ConversationalRAG"}

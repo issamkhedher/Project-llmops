@@ -1,0 +1,294 @@
+{"timestamp": "2025-11-25T23:16:18.017234Z", "level": "info", "event": "Running in LOCAL mode: .env loaded"}
+{"timestamp": "2025-11-25T23:16:18.025449Z", "level": "info", "event": "YAML config loaded"}
+{"session_id": "session_20251126_001618_e66a288d", "temp_dir": "data/session_20251126_001618_e66a288d", "faiss_dir": "faiss_index/session_20251126_001618_e66a288d", "sessionized": true, "timestamp": "2025-11-25T23:16:18.028701Z", "level": "info", "event": "ChatIngestor initialized"}
+{"uploaded": "The 2025 AI Engineering Report.txt", "saved_as": "data/session_20251126_001618_e66a288d/02ea6d5e.txt", "timestamp": "2025-11-25T23:16:18.031314Z", "level": "info", "event": "File saved for ingestion"}
+{"count": 1, "timestamp": "2025-11-25T23:16:18.033243Z", "level": "info", "event": "Documents loaded"}
+{"chunks": 11, "chunk_size": 1000, "overlap": 200, "timestamp": "2025-11-25T23:16:18.035993Z", "level": "info", "event": "Documents split"}
+{"model": "sentence-transformers/paraphrase-albert-small-v2", "timestamp": "2025-11-25T23:16:18.038316Z", "level": "info", "event": "Loading embedding model"}
+Load pretrained SentenceTransformer: sentence-transformers/paraphrase-albert-small-v2
+Loading faiss with AVX2 support.
+Successfully loaded faiss with AVX2 support.
+{"added": 1, "index": "faiss_index/session_20251126_001618_e66a288d", "timestamp": "2025-11-25T23:16:23.464229Z", "level": "info", "event": "FAISS index updated"}
+{"k": 5, "fetch_k": 20, "lambda_mult": 0.5, "timestamp": "2025-11-25T23:16:23.465028Z", "level": "info", "event": "Using MMR search"}
+{"timestamp": "2025-11-25T23:16:23.468166Z", "level": "info", "event": "Running in LOCAL mode: .env loaded"}
+{"timestamp": "2025-11-25T23:16:23.470782Z", "level": "info", "event": "YAML config loaded"}
+{"provider": "HuggingFaceH4", "model": "HuggingFaceH4/zephyr-7b-beta", "timestamp": "2025-11-25T23:16:23.471534Z", "level": "info", "event": "Loading LLM"}
+{"session_id": "session_20251126_001618_e66a288d", "timestamp": "2025-11-25T23:16:27.023077Z", "level": "info", "event": "LLM loaded successfully"}
+{"session_id": "session_20251126_001618_e66a288d", "timestamp": "2025-11-25T23:16:27.023521Z", "level": "info", "event": "ConversationalRAG initialized"}
+{"timestamp": "2025-11-25T23:16:27.024951Z", "level": "info", "event": "Running in LOCAL mode: .env loaded"}
+{"timestamp": "2025-11-25T23:16:27.027116Z", "level": "info", "event": "YAML config loaded"}
+{"model": "sentence-transformers/paraphrase-albert-small-v2", "timestamp": "2025-11-25T23:16:27.027530Z", "level": "info", "event": "Loading embedding model"}
+Load pretrained SentenceTransformer: sentence-transformers/paraphrase-albert-small-v2
+{"session_id": "session_20251126_001618_e66a288d", "timestamp": "2025-11-25T23:16:29.250637Z", "level": "info", "event": "LCEL graph built successfully"}
+{"index_path": "faiss_index/session_20251126_001618_e66a288d", "index_name": "index", "search_type": "mmr", "k": 5, "fetch_k": 20, "lambda_mult": 0.5, "session_id": "session_20251126_001618_e66a288d", "timestamp": "2025-11-25T23:16:29.252173Z", "level": "info", "event": "FAISS retriever loaded successfully"}
+{"session_id": "session_20251126_001618_e66a288d", "user_input": "For customer-facing applications, which company's models dominate the top rankings?", "answer_preview": "System: Answer the question based only on this context:\n\nFor those curious, we also rounded up which models are most popular among these modalities. S", "timestamp": "2025-11-25T23:16:35.117315Z", "level": "info", "event": "Chain invoked successfully"}
+{"timestamp": "2025-11-25T23:18:03.345350Z", "level": "info", "event": "Running in LOCAL mode: .env loaded"}
+{"timestamp": "2025-11-25T23:18:03.349710Z", "level": "info", "event": "YAML config loaded"}
+{"session_id": "session_20251126_001803_f8c87192", "temp_dir": "data/session_20251126_001803_f8c87192", "faiss_dir": "faiss_index/session_20251126_001803_f8c87192", "sessionized": true, "timestamp": "2025-11-25T23:18:03.351450Z", "level": "info", "event": "ChatIngestor initialized"}
+{"uploaded": "The 2025 AI Engineering Report.txt", "saved_as": "data/session_20251126_001803_f8c87192/99c97a28.txt", "timestamp": "2025-11-25T23:18:03.352830Z", "level": "info", "event": "File saved for ingestion"}
+{"count": 1, "timestamp": "2025-11-25T23:18:03.354046Z", "level": "info", "event": "Documents loaded"}
+{"chunks": 11, "chunk_size": 1000, "overlap": 200, "timestamp": "2025-11-25T23:18:03.355443Z", "level": "info", "event": "Documents split"}
+{"model": "sentence-transformers/paraphrase-albert-small-v2", "timestamp": "2025-11-25T23:18:03.356816Z", "level": "info", "event": "Loading embedding model"}
+Load pretrained SentenceTransformer: sentence-transformers/paraphrase-albert-small-v2
+{"added": 1, "index": "faiss_index/session_20251126_001803_f8c87192", "timestamp": "2025-11-25T23:18:05.681627Z", "level": "info", "event": "FAISS index updated"}
+{"k": 5, "fetch_k": 20, "lambda_mult": 0.5, "timestamp": "2025-11-25T23:18:05.682360Z", "level": "info", "event": "Using MMR search"}
+{"timestamp": "2025-11-25T23:18:05.684069Z", "level": "info", "event": "Running in LOCAL mode: .env loaded"}
+{"timestamp": "2025-11-25T23:18:05.686452Z", "level": "info", "event": "YAML config loaded"}
+{"provider": "HuggingFaceH4", "model": "HuggingFaceH4/zephyr-7b-beta", "timestamp": "2025-11-25T23:18:05.686920Z", "level": "info", "event": "Loading LLM"}
+{"session_id": "session_20251126_001803_f8c87192", "timestamp": "2025-11-25T23:18:08.136034Z", "level": "info", "event": "LLM loaded successfully"}
+{"session_id": "session_20251126_001803_f8c87192", "timestamp": "2025-11-25T23:18:08.136506Z", "level": "info", "event": "ConversationalRAG initialized"}
+{"timestamp": "2025-11-25T23:18:08.137823Z", "level": "info", "event": "Running in LOCAL mode: .env loaded"}
+{"timestamp": "2025-11-25T23:18:08.139254Z", "level": "info", "event": "YAML config loaded"}
+{"model": "sentence-transformers/paraphrase-albert-small-v2", "timestamp": "2025-11-25T23:18:08.139691Z", "level": "info", "event": "Loading embedding model"}
+Load pretrained SentenceTransformer: sentence-transformers/paraphrase-albert-small-v2
+{"session_id": "session_20251126_001803_f8c87192", "timestamp": "2025-11-25T23:18:10.337024Z", "level": "info", "event": "LCEL graph built successfully"}
+{"index_path": "faiss_index/session_20251126_001803_f8c87192", "index_name": "index", "search_type": "mmr", "k": 5, "fetch_k": 20, "lambda_mult": 0.5, "session_id": "session_20251126_001803_f8c87192", "timestamp": "2025-11-25T23:18:10.338581Z", "level": "info", "event": "FAISS retriever loaded successfully"}
+{"session_id": "session_20251126_001803_f8c87192", "user_input": "For customer-facing applications, which company's models dominate the top rankings?", "answer_preview": "System: Answer the question based only on this context:\n\nFor those curious, we also rounded up which models are most popular among these modalities. S", "timestamp": "2025-11-25T23:18:15.254882Z", "level": "info", "event": "Chain invoked successfully"}
+{"timestamp": "2025-11-25T23:18:15.259827Z", "level": "info", "event": "Running in LOCAL mode: .env loaded"}
+{"timestamp": "2025-11-25T23:18:15.261337Z", "level": "info", "event": "YAML config loaded"}
+{"session_id": "session_20251126_001815_00403dcf", "temp_dir": "data/session_20251126_001815_00403dcf", "faiss_dir": "faiss_index/session_20251126_001815_00403dcf", "sessionized": true, "timestamp": "2025-11-25T23:18:15.262133Z", "level": "info", "event": "ChatIngestor initialized"}
+{"uploaded": "The 2025 AI Engineering Report.txt", "saved_as": "data/session_20251126_001815_00403dcf/76149171.txt", "timestamp": "2025-11-25T23:18:15.262727Z", "level": "info", "event": "File saved for ingestion"}
+{"count": 1, "timestamp": "2025-11-25T23:18:15.263102Z", "level": "info", "event": "Documents loaded"}
+{"chunks": 11, "chunk_size": 1000, "overlap": 200, "timestamp": "2025-11-25T23:18:15.263508Z", "level": "info", "event": "Documents split"}
+{"model": "sentence-transformers/paraphrase-albert-small-v2", "timestamp": "2025-11-25T23:18:15.263863Z", "level": "info", "event": "Loading embedding model"}
+Load pretrained SentenceTransformer: sentence-transformers/paraphrase-albert-small-v2
+{"added": 1, "index": "faiss_index/session_20251126_001815_00403dcf", "timestamp": "2025-11-25T23:18:17.350945Z", "level": "info", "event": "FAISS index updated"}
+{"k": 5, "fetch_k": 20, "lambda_mult": 0.5, "timestamp": "2025-11-25T23:18:17.352054Z", "level": "info", "event": "Using MMR search"}
+{"timestamp": "2025-11-25T23:18:17.354326Z", "level": "info", "event": "Running in LOCAL mode: .env loaded"}
+{"timestamp": "2025-11-25T23:18:17.358214Z", "level": "info", "event": "YAML config loaded"}
+{"provider": "HuggingFaceH4", "model": "HuggingFaceH4/zephyr-7b-beta", "timestamp": "2025-11-25T23:18:17.359209Z", "level": "info", "event": "Loading LLM"}
+{"session_id": "session_20251126_001815_00403dcf", "timestamp": "2025-11-25T23:18:19.690611Z", "level": "info", "event": "LLM loaded successfully"}
+{"session_id": "session_20251126_001815_00403dcf", "timestamp": "2025-11-25T23:18:19.691039Z", "level": "info", "event": "ConversationalRAG initialized"}
+{"timestamp": "2025-11-25T23:18:19.691940Z", "level": "info", "event": "Running in LOCAL mode: .env loaded"}
+{"timestamp": "2025-11-25T23:18:19.693666Z", "level": "info", "event": "YAML config loaded"}
+{"model": "sentence-transformers/paraphrase-albert-small-v2", "timestamp": "2025-11-25T23:18:19.694021Z", "level": "info", "event": "Loading embedding model"}
+Load pretrained SentenceTransformer: sentence-transformers/paraphrase-albert-small-v2
+{"session_id": "session_20251126_001815_00403dcf", "timestamp": "2025-11-25T23:18:22.196137Z", "level": "info", "event": "LCEL graph built successfully"}
+{"index_path": "faiss_index/session_20251126_001815_00403dcf", "index_name": "index", "search_type": "mmr", "k": 5, "fetch_k": 20, "lambda_mult": 0.5, "session_id": "session_20251126_001815_00403dcf", "timestamp": "2025-11-25T23:18:22.197962Z", "level": "info", "event": "FAISS retriever loaded successfully"}
+{"session_id": "session_20251126_001815_00403dcf", "user_input": "What percentage of respondents are using RAG in some form?", "answer_preview": "System: Answer the question based only on this context:\n\nUnsurprisingly, prompts are updated even more frequently. 70% of folks are updating their pro", "timestamp": "2025-11-25T23:18:30.991075Z", "level": "info", "event": "Chain invoked successfully"}
+{"timestamp": "2025-11-25T23:18:30.996025Z", "level": "info", "event": "Running in LOCAL mode: .env loaded"}
+{"timestamp": "2025-11-25T23:18:30.997448Z", "level": "info", "event": "YAML config loaded"}
+{"session_id": "session_20251126_001830_956bfe9c", "temp_dir": "data/session_20251126_001830_956bfe9c", "faiss_dir": "faiss_index/session_20251126_001830_956bfe9c", "sessionized": true, "timestamp": "2025-11-25T23:18:30.998311Z", "level": "info", "event": "ChatIngestor initialized"}
+{"uploaded": "The 2025 AI Engineering Report.txt", "saved_as": "data/session_20251126_001830_956bfe9c/3157cb68.txt", "timestamp": "2025-11-25T23:18:30.998837Z", "level": "info", "event": "File saved for ingestion"}
+{"count": 1, "timestamp": "2025-11-25T23:18:30.999197Z", "level": "info", "event": "Documents loaded"}
+{"chunks": 11, "chunk_size": 1000, "overlap": 200, "timestamp": "2025-11-25T23:18:30.999577Z", "level": "info", "event": "Documents split"}
+{"model": "sentence-transformers/paraphrase-albert-small-v2", "timestamp": "2025-11-25T23:18:31.000174Z", "level": "info", "event": "Loading embedding model"}
+Load pretrained SentenceTransformer: sentence-transformers/paraphrase-albert-small-v2
+{"added": 1, "index": "faiss_index/session_20251126_001830_956bfe9c", "timestamp": "2025-11-25T23:18:32.962802Z", "level": "info", "event": "FAISS index updated"}
+{"k": 5, "fetch_k": 20, "lambda_mult": 0.5, "timestamp": "2025-11-25T23:18:32.964030Z", "level": "info", "event": "Using MMR search"}
+{"timestamp": "2025-11-25T23:18:32.966553Z", "level": "info", "event": "Running in LOCAL mode: .env loaded"}
+{"timestamp": "2025-11-25T23:18:32.969929Z", "level": "info", "event": "YAML config loaded"}
+{"provider": "HuggingFaceH4", "model": "HuggingFaceH4/zephyr-7b-beta", "timestamp": "2025-11-25T23:18:32.970736Z", "level": "info", "event": "Loading LLM"}
+{"session_id": "session_20251126_001830_956bfe9c", "timestamp": "2025-11-25T23:18:35.267614Z", "level": "info", "event": "LLM loaded successfully"}
+{"session_id": "session_20251126_001830_956bfe9c", "timestamp": "2025-11-25T23:18:35.268184Z", "level": "info", "event": "ConversationalRAG initialized"}
+{"timestamp": "2025-11-25T23:18:35.269252Z", "level": "info", "event": "Running in LOCAL mode: .env loaded"}
+{"timestamp": "2025-11-25T23:18:35.271039Z", "level": "info", "event": "YAML config loaded"}
+{"model": "sentence-transformers/paraphrase-albert-small-v2", "timestamp": "2025-11-25T23:18:35.271424Z", "level": "info", "event": "Loading embedding model"}
+Load pretrained SentenceTransformer: sentence-transformers/paraphrase-albert-small-v2
+{"session_id": "session_20251126_001830_956bfe9c", "timestamp": "2025-11-25T23:18:37.113848Z", "level": "info", "event": "LCEL graph built successfully"}
+{"index_path": "faiss_index/session_20251126_001830_956bfe9c", "index_name": "index", "search_type": "mmr", "k": 5, "fetch_k": 20, "lambda_mult": 0.5, "session_id": "session_20251126_001830_956bfe9c", "timestamp": "2025-11-25T23:18:37.115239Z", "level": "info", "event": "FAISS retriever loaded successfully"}
+{"session_id": "session_20251126_001830_956bfe9c", "user_input": "How often are most respondents updating their models?", "answer_preview": "System: Answer the question based only on this context:\n\nUnsurprisingly, prompts are updated even more frequently. 70% of folks are updating their pro", "timestamp": "2025-11-25T23:18:44.740044Z", "level": "info", "event": "Chain invoked successfully"}
+{"timestamp": "2025-11-25T23:21:49.638466Z", "level": "info", "event": "Running in LOCAL mode: .env loaded"}
+{"timestamp": "2025-11-25T23:21:49.643381Z", "level": "info", "event": "YAML config loaded"}
+{"session_id": "session_20251126_002149_9938c698", "temp_dir": "data/session_20251126_002149_9938c698", "faiss_dir": "faiss_index/session_20251126_002149_9938c698", "sessionized": true, "timestamp": "2025-11-25T23:21:49.645113Z", "level": "info", "event": "ChatIngestor initialized"}
+{"uploaded": "The 2025 AI Engineering Report.txt", "saved_as": "data/session_20251126_002149_9938c698/5a277c50.txt", "timestamp": "2025-11-25T23:21:49.646937Z", "level": "info", "event": "File saved for ingestion"}
+{"count": 1, "timestamp": "2025-11-25T23:21:49.648280Z", "level": "info", "event": "Documents loaded"}
+{"chunks": 11, "chunk_size": 1000, "overlap": 200, "timestamp": "2025-11-25T23:21:49.650816Z", "level": "info", "event": "Documents split"}
+{"model": "sentence-transformers/paraphrase-albert-small-v2", "timestamp": "2025-11-25T23:21:49.653026Z", "level": "info", "event": "Loading embedding model"}
+Load pretrained SentenceTransformer: sentence-transformers/paraphrase-albert-small-v2
+{"added": 1, "index": "faiss_index/session_20251126_002149_9938c698", "timestamp": "2025-11-25T23:21:51.725585Z", "level": "info", "event": "FAISS index updated"}
+{"k": 5, "fetch_k": 20, "lambda_mult": 0.5, "timestamp": "2025-11-25T23:21:51.726313Z", "level": "info", "event": "Using MMR search"}
+{"timestamp": "2025-11-25T23:21:51.728365Z", "level": "info", "event": "Running in LOCAL mode: .env loaded"}
+{"timestamp": "2025-11-25T23:21:51.730762Z", "level": "info", "event": "YAML config loaded"}
+{"provider": "HuggingFaceH4", "model": "HuggingFaceH4/zephyr-7b-beta", "timestamp": "2025-11-25T23:21:51.731340Z", "level": "info", "event": "Loading LLM"}
+{"session_id": "session_20251126_002149_9938c698", "timestamp": "2025-11-25T23:21:54.205830Z", "level": "info", "event": "LLM loaded successfully"}
+{"session_id": "session_20251126_002149_9938c698", "timestamp": "2025-11-25T23:21:54.206402Z", "level": "info", "event": "ConversationalRAG initialized"}
+{"timestamp": "2025-11-25T23:21:54.207793Z", "level": "info", "event": "Running in LOCAL mode: .env loaded"}
+{"timestamp": "2025-11-25T23:21:54.209303Z", "level": "info", "event": "YAML config loaded"}
+{"model": "sentence-transformers/paraphrase-albert-small-v2", "timestamp": "2025-11-25T23:21:54.209648Z", "level": "info", "event": "Loading embedding model"}
+Load pretrained SentenceTransformer: sentence-transformers/paraphrase-albert-small-v2
+{"session_id": "session_20251126_002149_9938c698", "timestamp": "2025-11-25T23:21:56.598813Z", "level": "info", "event": "LCEL graph built successfully"}
+{"index_path": "faiss_index/session_20251126_002149_9938c698", "index_name": "index", "search_type": "mmr", "k": 5, "fetch_k": 20, "lambda_mult": 0.5, "session_id": "session_20251126_002149_9938c698", "timestamp": "2025-11-25T23:21:56.600329Z", "level": "info", "event": "FAISS retriever loaded successfully"}
+{"session_id": "session_20251126_002149_9938c698", "user_input": "What percentage of respondents are using RAG in some form?", "answer_preview": "System: Answer the question based only on this context:\n\nUnsurprisingly, prompts are updated even more frequently. 70% of folks are updating their pro", "timestamp": "2025-11-25T23:22:05.356245Z", "level": "info", "event": "Chain invoked successfully"}
+HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 404 Not Found"
+Error running evaluator <DynamicRunEvaluator evaluate> on run 019abd52-c541-7404-bd4c-54a617df1cce: NotFoundError("Error code: 404 - {'error': {'message': 'The model `gpt-4` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'param': None, 'code': 'model_not_found'}}")
+Traceback (most recent call last):
+  File "/home/issam/PycharmProjects/Project-llmops/.venv/lib/python3.10/site-packages/langsmith/evaluation/_runner.py", line 1619, in _run_evaluators
+    evaluator_response = evaluator.evaluate_run(  # type: ignore[call-arg]
+  File "/home/issam/PycharmProjects/Project-llmops/.venv/lib/python3.10/site-packages/langsmith/evaluation/evaluator.py", line 351, in evaluate_run
+    result = self.func(
+  File "/home/issam/PycharmProjects/Project-llmops/.venv/lib/python3.10/site-packages/langsmith/run_helpers.py", line 704, in wrapper
+    function_result = run_container["context"].run(
+  File "/home/issam/PycharmProjects/Project-llmops/.venv/lib/python3.10/site-packages/langsmith/evaluation/evaluator.py", line 777, in wrapper
+    return func(*args, **kwargs)
+  File "/home/issam/PycharmProjects/Project-llmops/.venv/lib/python3.10/site-packages/langsmith/run_helpers.py", line 704, in wrapper
+    function_result = run_container["context"].run(
+  File "/home/issam/PycharmProjects/Project-llmops/.venv/lib/python3.10/site-packages/langsmith/evaluation/integrations/_langchain.py", line 266, in evaluate
+    results = self.evaluator.evaluate_strings(**eval_inputs)
+  File "/home/issam/PycharmProjects/Project-llmops/.venv/lib/python3.10/site-packages/langchain/evaluation/schema.py", line 223, in evaluate_strings
+    return self._evaluate_strings(
+  File "/home/issam/PycharmProjects/Project-llmops/.venv/lib/python3.10/site-packages/langchain/evaluation/qa/eval_chain.py", line 313, in _evaluate_strings
+    result = self(
+  File "/home/issam/PycharmProjects/Project-llmops/.venv/lib/python3.10/site-packages/langchain_core/_api/deprecation.py", line 189, in warning_emitting_wrapper
+    return wrapped(*args, **kwargs)
+  File "/home/issam/PycharmProjects/Project-llmops/.venv/lib/python3.10/site-packages/langchain/chains/base.py", line 410, in __call__
+    return self.invoke(
+  File "/home/issam/PycharmProjects/Project-llmops/.venv/lib/python3.10/site-packages/langchain/chains/base.py", line 165, in invoke
+    self._call(inputs, run_manager=run_manager)
+  File "/home/issam/PycharmProjects/Project-llmops/.venv/lib/python3.10/site-packages/langchain/chains/llm.py", line 127, in _call
+    response = self.generate([inputs], run_manager=run_manager)
+  File "/home/issam/PycharmProjects/Project-llmops/.venv/lib/python3.10/site-packages/langchain/chains/llm.py", line 139, in generate
+    return self.llm.generate_prompt(
+  File "/home/issam/PycharmProjects/Project-llmops/.venv/lib/python3.10/site-packages/langchain_core/language_models/chat_models.py", line 980, in generate_prompt
+    return self.generate(prompt_messages, stop=stop, callbacks=callbacks, **kwargs)
+  File "/home/issam/PycharmProjects/Project-llmops/.venv/lib/python3.10/site-packages/langchain_core/language_models/chat_models.py", line 799, in generate
+    self._generate_with_cache(
+  File "/home/issam/PycharmProjects/Project-llmops/.venv/lib/python3.10/site-packages/langchain_core/language_models/chat_models.py", line 1045, in _generate_with_cache
+    result = self._generate(
+  File "/home/issam/PycharmProjects/Project-llmops/.venv/lib/python3.10/site-packages/langchain_openai/chat_models/base.py", line 689, in _generate
+    response = self.client.create(**payload)
+  File "/home/issam/PycharmProjects/Project-llmops/.venv/lib/python3.10/site-packages/openai/_utils/_utils.py", line 286, in wrapper
+    return func(*args, **kwargs)
+  File "/home/issam/PycharmProjects/Project-llmops/.venv/lib/python3.10/site-packages/openai/resources/chat/completions/completions.py", line 1147, in create
+    return self._post(
+  File "/home/issam/PycharmProjects/Project-llmops/.venv/lib/python3.10/site-packages/openai/_base_client.py", line 1259, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+  File "/home/issam/PycharmProjects/Project-llmops/.venv/lib/python3.10/site-packages/openai/_base_client.py", line 1047, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.NotFoundError: Error code: 404 - {'error': {'message': 'The model `gpt-4` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'param': None, 'code': 'model_not_found'}}
+{"timestamp": "2025-11-25T23:22:06.657253Z", "level": "info", "event": "Running in LOCAL mode: .env loaded"}
+{"timestamp": "2025-11-25T23:22:06.665016Z", "level": "info", "event": "YAML config loaded"}
+{"session_id": "session_20251126_002206_c62e9559", "temp_dir": "data/session_20251126_002206_c62e9559", "faiss_dir": "faiss_index/session_20251126_002206_c62e9559", "sessionized": true, "timestamp": "2025-11-25T23:22:06.667934Z", "level": "info", "event": "ChatIngestor initialized"}
+{"uploaded": "The 2025 AI Engineering Report.txt", "saved_as": "data/session_20251126_002206_c62e9559/3134dfae.txt", "timestamp": "2025-11-25T23:22:06.670560Z", "level": "info", "event": "File saved for ingestion"}
+{"count": 1, "timestamp": "2025-11-25T23:22:06.672608Z", "level": "info", "event": "Documents loaded"}
+{"chunks": 11, "chunk_size": 1000, "overlap": 200, "timestamp": "2025-11-25T23:22:06.674694Z", "level": "info", "event": "Documents split"}
+{"model": "sentence-transformers/paraphrase-albert-small-v2", "timestamp": "2025-11-25T23:22:06.676699Z", "level": "info", "event": "Loading embedding model"}
+Load pretrained SentenceTransformer: sentence-transformers/paraphrase-albert-small-v2
+{"added": 1, "index": "faiss_index/session_20251126_002206_c62e9559", "timestamp": "2025-11-25T23:22:08.665042Z", "level": "info", "event": "FAISS index updated"}
+{"k": 5, "fetch_k": 20, "lambda_mult": 0.5, "timestamp": "2025-11-25T23:22:08.665812Z", "level": "info", "event": "Using MMR search"}
+{"timestamp": "2025-11-25T23:22:08.668066Z", "level": "info", "event": "Running in LOCAL mode: .env loaded"}
+{"timestamp": "2025-11-25T23:22:08.671315Z", "level": "info", "event": "YAML config loaded"}
+{"provider": "HuggingFaceH4", "model": "HuggingFaceH4/zephyr-7b-beta", "timestamp": "2025-11-25T23:22:08.672288Z", "level": "info", "event": "Loading LLM"}
+{"session_id": "session_20251126_002206_c62e9559", "timestamp": "2025-11-25T23:22:11.771061Z", "level": "info", "event": "LLM loaded successfully"}
+{"session_id": "session_20251126_002206_c62e9559", "timestamp": "2025-11-25T23:22:11.771500Z", "level": "info", "event": "ConversationalRAG initialized"}
+{"timestamp": "2025-11-25T23:22:11.773252Z", "level": "info", "event": "Running in LOCAL mode: .env loaded"}
+{"timestamp": "2025-11-25T23:22:11.775429Z", "level": "info", "event": "YAML config loaded"}
+{"model": "sentence-transformers/paraphrase-albert-small-v2", "timestamp": "2025-11-25T23:22:11.775799Z", "level": "info", "event": "Loading embedding model"}
+Load pretrained SentenceTransformer: sentence-transformers/paraphrase-albert-small-v2
+{"session_id": "session_20251126_002206_c62e9559", "timestamp": "2025-11-25T23:22:13.811377Z", "level": "info", "event": "LCEL graph built successfully"}
+{"index_path": "faiss_index/session_20251126_002206_c62e9559", "index_name": "index", "search_type": "mmr", "k": 5, "fetch_k": 20, "lambda_mult": 0.5, "session_id": "session_20251126_002206_c62e9559", "timestamp": "2025-11-25T23:22:13.812925Z", "level": "info", "event": "FAISS retriever loaded successfully"}
+{"session_id": "session_20251126_002206_c62e9559", "user_input": "How often are most respondents updating their models?", "answer_preview": "System: Answer the question based only on this context:\n\nUnsurprisingly, prompts are updated even more frequently. 70% of folks are updating their pro", "timestamp": "2025-11-25T23:22:21.460560Z", "level": "info", "event": "Chain invoked successfully"}
+HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 404 Not Found"
+Error running evaluator <DynamicRunEvaluator evaluate> on run 019abd53-07bd-75a9-9d7c-556ab949ebdd: NotFoundError("Error code: 404 - {'error': {'message': 'The model `gpt-4` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'param': None, 'code': 'model_not_found'}}")
+Traceback (most recent call last):
+  File "/home/issam/PycharmProjects/Project-llmops/.venv/lib/python3.10/site-packages/langsmith/evaluation/_runner.py", line 1619, in _run_evaluators
+    evaluator_response = evaluator.evaluate_run(  # type: ignore[call-arg]
+  File "/home/issam/PycharmProjects/Project-llmops/.venv/lib/python3.10/site-packages/langsmith/evaluation/evaluator.py", line 351, in evaluate_run
+    result = self.func(
+  File "/home/issam/PycharmProjects/Project-llmops/.venv/lib/python3.10/site-packages/langsmith/run_helpers.py", line 704, in wrapper
+    function_result = run_container["context"].run(
+  File "/home/issam/PycharmProjects/Project-llmops/.venv/lib/python3.10/site-packages/langsmith/evaluation/evaluator.py", line 777, in wrapper
+    return func(*args, **kwargs)
+  File "/home/issam/PycharmProjects/Project-llmops/.venv/lib/python3.10/site-packages/langsmith/run_helpers.py", line 704, in wrapper
+    function_result = run_container["context"].run(
+  File "/home/issam/PycharmProjects/Project-llmops/.venv/lib/python3.10/site-packages/langsmith/evaluation/integrations/_langchain.py", line 266, in evaluate
+    results = self.evaluator.evaluate_strings(**eval_inputs)
+  File "/home/issam/PycharmProjects/Project-llmops/.venv/lib/python3.10/site-packages/langchain/evaluation/schema.py", line 223, in evaluate_strings
+    return self._evaluate_strings(
+  File "/home/issam/PycharmProjects/Project-llmops/.venv/lib/python3.10/site-packages/langchain/evaluation/qa/eval_chain.py", line 313, in _evaluate_strings
+    result = self(
+  File "/home/issam/PycharmProjects/Project-llmops/.venv/lib/python3.10/site-packages/langchain_core/_api/deprecation.py", line 189, in warning_emitting_wrapper
+    return wrapped(*args, **kwargs)
+  File "/home/issam/PycharmProjects/Project-llmops/.venv/lib/python3.10/site-packages/langchain/chains/base.py", line 410, in __call__
+    return self.invoke(
+  File "/home/issam/PycharmProjects/Project-llmops/.venv/lib/python3.10/site-packages/langchain/chains/base.py", line 165, in invoke
+    self._call(inputs, run_manager=run_manager)
+  File "/home/issam/PycharmProjects/Project-llmops/.venv/lib/python3.10/site-packages/langchain/chains/llm.py", line 127, in _call
+    response = self.generate([inputs], run_manager=run_manager)
+  File "/home/issam/PycharmProjects/Project-llmops/.venv/lib/python3.10/site-packages/langchain/chains/llm.py", line 139, in generate
+    return self.llm.generate_prompt(
+  File "/home/issam/PycharmProjects/Project-llmops/.venv/lib/python3.10/site-packages/langchain_core/language_models/chat_models.py", line 980, in generate_prompt
+    return self.generate(prompt_messages, stop=stop, callbacks=callbacks, **kwargs)
+  File "/home/issam/PycharmProjects/Project-llmops/.venv/lib/python3.10/site-packages/langchain_core/language_models/chat_models.py", line 799, in generate
+    self._generate_with_cache(
+  File "/home/issam/PycharmProjects/Project-llmops/.venv/lib/python3.10/site-packages/langchain_core/language_models/chat_models.py", line 1045, in _generate_with_cache
+    result = self._generate(
+  File "/home/issam/PycharmProjects/Project-llmops/.venv/lib/python3.10/site-packages/langchain_openai/chat_models/base.py", line 689, in _generate
+    response = self.client.create(**payload)
+  File "/home/issam/PycharmProjects/Project-llmops/.venv/lib/python3.10/site-packages/openai/_utils/_utils.py", line 286, in wrapper
+    return func(*args, **kwargs)
+  File "/home/issam/PycharmProjects/Project-llmops/.venv/lib/python3.10/site-packages/openai/resources/chat/completions/completions.py", line 1147, in create
+    return self._post(
+  File "/home/issam/PycharmProjects/Project-llmops/.venv/lib/python3.10/site-packages/openai/_base_client.py", line 1259, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+  File "/home/issam/PycharmProjects/Project-llmops/.venv/lib/python3.10/site-packages/openai/_base_client.py", line 1047, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.NotFoundError: Error code: 404 - {'error': {'message': 'The model `gpt-4` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'param': None, 'code': 'model_not_found'}}
+{"timestamp": "2025-11-25T23:22:22.407325Z", "level": "info", "event": "Running in LOCAL mode: .env loaded"}
+{"timestamp": "2025-11-25T23:22:22.414719Z", "level": "info", "event": "YAML config loaded"}
+{"session_id": "session_20251126_002222_31815ca3", "temp_dir": "data/session_20251126_002222_31815ca3", "faiss_dir": "faiss_index/session_20251126_002222_31815ca3", "sessionized": true, "timestamp": "2025-11-25T23:22:22.417854Z", "level": "info", "event": "ChatIngestor initialized"}
+{"uploaded": "The 2025 AI Engineering Report.txt", "saved_as": "data/session_20251126_002222_31815ca3/ece364b8.txt", "timestamp": "2025-11-25T23:22:22.420387Z", "level": "info", "event": "File saved for ingestion"}
+{"count": 1, "timestamp": "2025-11-25T23:22:22.422372Z", "level": "info", "event": "Documents loaded"}
+{"chunks": 11, "chunk_size": 1000, "overlap": 200, "timestamp": "2025-11-25T23:22:22.424175Z", "level": "info", "event": "Documents split"}
+{"model": "sentence-transformers/paraphrase-albert-small-v2", "timestamp": "2025-11-25T23:22:22.426164Z", "level": "info", "event": "Loading embedding model"}
+Load pretrained SentenceTransformer: sentence-transformers/paraphrase-albert-small-v2
+{"added": 1, "index": "faiss_index/session_20251126_002222_31815ca3", "timestamp": "2025-11-25T23:22:24.642721Z", "level": "info", "event": "FAISS index updated"}
+{"k": 5, "fetch_k": 20, "lambda_mult": 0.5, "timestamp": "2025-11-25T23:22:24.643501Z", "level": "info", "event": "Using MMR search"}
+{"timestamp": "2025-11-25T23:22:24.644852Z", "level": "info", "event": "Running in LOCAL mode: .env loaded"}
+{"timestamp": "2025-11-25T23:22:24.647043Z", "level": "info", "event": "YAML config loaded"}
+{"provider": "HuggingFaceH4", "model": "HuggingFaceH4/zephyr-7b-beta", "timestamp": "2025-11-25T23:22:24.647398Z", "level": "info", "event": "Loading LLM"}
+{"session_id": "session_20251126_002222_31815ca3", "timestamp": "2025-11-25T23:22:27.870570Z", "level": "info", "event": "LLM loaded successfully"}
+{"session_id": "session_20251126_002222_31815ca3", "timestamp": "2025-11-25T23:22:27.871307Z", "level": "info", "event": "ConversationalRAG initialized"}
+{"timestamp": "2025-11-25T23:22:27.873089Z", "level": "info", "event": "Running in LOCAL mode: .env loaded"}
+{"timestamp": "2025-11-25T23:22:27.875303Z", "level": "info", "event": "YAML config loaded"}
+{"model": "sentence-transformers/paraphrase-albert-small-v2", "timestamp": "2025-11-25T23:22:27.875703Z", "level": "info", "event": "Loading embedding model"}
+Load pretrained SentenceTransformer: sentence-transformers/paraphrase-albert-small-v2
+{"session_id": "session_20251126_002222_31815ca3", "timestamp": "2025-11-25T23:22:29.773532Z", "level": "info", "event": "LCEL graph built successfully"}
+{"index_path": "faiss_index/session_20251126_002222_31815ca3", "index_name": "index", "search_type": "mmr", "k": 5, "fetch_k": 20, "lambda_mult": 0.5, "session_id": "session_20251126_002222_31815ca3", "timestamp": "2025-11-25T23:22:29.774797Z", "level": "info", "event": "FAISS retriever loaded successfully"}
+{"session_id": "session_20251126_002222_31815ca3", "user_input": "For customer-facing applications, which company's models dominate the top rankings?", "answer_preview": "System: Answer the question based only on this context:\n\nFor those curious, we also rounded up which models are most popular among these modalities. S", "timestamp": "2025-11-25T23:22:35.252021Z", "level": "info", "event": "Chain invoked successfully"}
+HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 404 Not Found"
+Error running evaluator <DynamicRunEvaluator evaluate> on run 019abd53-4542-766b-a677-18405a45dea6: NotFoundError("Error code: 404 - {'error': {'message': 'The model `gpt-4` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'param': None, 'code': 'model_not_found'}}")
+Traceback (most recent call last):
+  File "/home/issam/PycharmProjects/Project-llmops/.venv/lib/python3.10/site-packages/langsmith/evaluation/_runner.py", line 1619, in _run_evaluators
+    evaluator_response = evaluator.evaluate_run(  # type: ignore[call-arg]
+  File "/home/issam/PycharmProjects/Project-llmops/.venv/lib/python3.10/site-packages/langsmith/evaluation/evaluator.py", line 351, in evaluate_run
+    result = self.func(
+  File "/home/issam/PycharmProjects/Project-llmops/.venv/lib/python3.10/site-packages/langsmith/run_helpers.py", line 704, in wrapper
+    function_result = run_container["context"].run(
+  File "/home/issam/PycharmProjects/Project-llmops/.venv/lib/python3.10/site-packages/langsmith/evaluation/evaluator.py", line 777, in wrapper
+    return func(*args, **kwargs)
+  File "/home/issam/PycharmProjects/Project-llmops/.venv/lib/python3.10/site-packages/langsmith/run_helpers.py", line 704, in wrapper
+    function_result = run_container["context"].run(
+  File "/home/issam/PycharmProjects/Project-llmops/.venv/lib/python3.10/site-packages/langsmith/evaluation/integrations/_langchain.py", line 266, in evaluate
+    results = self.evaluator.evaluate_strings(**eval_inputs)
+  File "/home/issam/PycharmProjects/Project-llmops/.venv/lib/python3.10/site-packages/langchain/evaluation/schema.py", line 223, in evaluate_strings
+    return self._evaluate_strings(
+  File "/home/issam/PycharmProjects/Project-llmops/.venv/lib/python3.10/site-packages/langchain/evaluation/qa/eval_chain.py", line 313, in _evaluate_strings
+    result = self(
+  File "/home/issam/PycharmProjects/Project-llmops/.venv/lib/python3.10/site-packages/langchain_core/_api/deprecation.py", line 189, in warning_emitting_wrapper
+    return wrapped(*args, **kwargs)
+  File "/home/issam/PycharmProjects/Project-llmops/.venv/lib/python3.10/site-packages/langchain/chains/base.py", line 410, in __call__
+    return self.invoke(
+  File "/home/issam/PycharmProjects/Project-llmops/.venv/lib/python3.10/site-packages/langchain/chains/base.py", line 165, in invoke
+    self._call(inputs, run_manager=run_manager)
+  File "/home/issam/PycharmProjects/Project-llmops/.venv/lib/python3.10/site-packages/langchain/chains/llm.py", line 127, in _call
+    response = self.generate([inputs], run_manager=run_manager)
+  File "/home/issam/PycharmProjects/Project-llmops/.venv/lib/python3.10/site-packages/langchain/chains/llm.py", line 139, in generate
+    return self.llm.generate_prompt(
+  File "/home/issam/PycharmProjects/Project-llmops/.venv/lib/python3.10/site-packages/langchain_core/language_models/chat_models.py", line 980, in generate_prompt
+    return self.generate(prompt_messages, stop=stop, callbacks=callbacks, **kwargs)
+  File "/home/issam/PycharmProjects/Project-llmops/.venv/lib/python3.10/site-packages/langchain_core/language_models/chat_models.py", line 799, in generate
+    self._generate_with_cache(
+  File "/home/issam/PycharmProjects/Project-llmops/.venv/lib/python3.10/site-packages/langchain_core/language_models/chat_models.py", line 1045, in _generate_with_cache
+    result = self._generate(
+  File "/home/issam/PycharmProjects/Project-llmops/.venv/lib/python3.10/site-packages/langchain_openai/chat_models/base.py", line 689, in _generate
+    response = self.client.create(**payload)
+  File "/home/issam/PycharmProjects/Project-llmops/.venv/lib/python3.10/site-packages/openai/_utils/_utils.py", line 286, in wrapper
+    return func(*args, **kwargs)
+  File "/home/issam/PycharmProjects/Project-llmops/.venv/lib/python3.10/site-packages/openai/resources/chat/completions/completions.py", line 1147, in create
+    return self._post(
+  File "/home/issam/PycharmProjects/Project-llmops/.venv/lib/python3.10/site-packages/openai/_base_client.py", line 1259, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+  File "/home/issam/PycharmProjects/Project-llmops/.venv/lib/python3.10/site-packages/openai/_base_client.py", line 1047, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.NotFoundError: Error code: 404 - {'error': {'message': 'The model `gpt-4` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'param': None, 'code': 'model_not_found'}}

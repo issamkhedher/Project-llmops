@@ -1,0 +1,2 @@
+{"timestamp": "2025-11-25T09:20:45.327302Z", "level": "info", "event": "Running in LOCAL mode: .env loaded"}
+{"error": "name 'ApiKeyManager' is not defined", "timestamp": "2025-11-25T09:20:45.327792Z", "level": "error", "event": "Failed to initialize ChatIngestor"}

@@ -1,0 +1,23 @@
+{"timestamp": "2025-11-25T17:32:59.609901Z", "level": "info", "event": "Running in LOCAL mode: .env loaded"}
+{"timestamp": "2025-11-25T17:32:59.612204Z", "level": "info", "event": "YAML config loaded"}
+{"session_id": "session_20251125_183259_7ec38245", "temp_dir": "data/session_20251125_183259_7ec38245", "faiss_dir": "faiss_index/session_20251125_183259_7ec38245", "sessionized": true, "timestamp": "2025-11-25T17:32:59.612564Z", "level": "info", "event": "ChatIngestor initialized"}
+{"uploaded": "agentic-ai-1.txt", "saved_as": "data/session_20251125_183259_7ec38245/bda81352.txt", "timestamp": "2025-11-25T17:32:59.612958Z", "level": "info", "event": "File saved for ingestion"}
+{"count": 1, "timestamp": "2025-11-25T17:32:59.613138Z", "level": "info", "event": "Documents loaded"}
+{"chunks": 4, "chunk_size": 1000, "overlap": 200, "timestamp": "2025-11-25T17:32:59.613500Z", "level": "info", "event": "Documents split"}
+{"model": "sentence-transformers/paraphrase-albert-small-v2", "timestamp": "2025-11-25T17:32:59.613661Z", "level": "info", "event": "Loading embedding model"}
+Load pretrained SentenceTransformer: sentence-transformers/paraphrase-albert-small-v2
+Loading faiss with AVX2 support.
+Successfully loaded faiss with AVX2 support.
+{"added": 1, "index": "faiss_index/session_20251125_183259_7ec38245", "timestamp": "2025-11-25T17:33:02.132859Z", "level": "info", "event": "FAISS index updated"}
+{"k": 5, "fetch_k": 20, "lambda_mult": 0.5, "timestamp": "2025-11-25T17:33:02.133080Z", "level": "info", "event": "Using MMR search"}
+{"timestamp": "2025-11-25T17:34:18.385914Z", "level": "info", "event": "Running in LOCAL mode: .env loaded"}
+{"timestamp": "2025-11-25T17:34:18.388312Z", "level": "info", "event": "YAML config loaded"}
+{"provider": "HuggingFaceH4", "model": "HuggingFaceH4/zephyr-7b-beta", "timestamp": "2025-11-25T17:34:18.388451Z", "level": "info", "event": "Loading LLM"}
+{"session_id": "session_20251125_183259_7ec38245", "timestamp": "2025-11-25T17:34:19.433478Z", "level": "info", "event": "LLM loaded successfully"}
+{"session_id": "session_20251125_183259_7ec38245", "timestamp": "2025-11-25T17:34:19.433661Z", "level": "info", "event": "ConversationalRAG initialized"}
+{"timestamp": "2025-11-25T17:34:19.434467Z", "level": "info", "event": "Running in LOCAL mode: .env loaded"}
+{"timestamp": "2025-11-25T17:34:19.436741Z", "level": "info", "event": "YAML config loaded"}
+{"model": "sentence-transformers/paraphrase-albert-small-v2", "timestamp": "2025-11-25T17:34:19.436853Z", "level": "info", "event": "Loading embedding model"}
+Load pretrained SentenceTransformer: sentence-transformers/paraphrase-albert-small-v2
+{"session_id": "session_20251125_183259_7ec38245", "timestamp": "2025-11-25T17:34:21.599349Z", "level": "info", "event": "LCEL graph built successfully"}
+{"index_path": "faiss_index/session_20251125_183259_7ec38245", "index_name": "index", "search_type": "mmr", "k": 5, "fetch_k": 20, "lambda_mult": 0.5, "session_id": "session_20251125_183259_7ec38245", "timestamp": "2025-11-25T17:34:21.599655Z", "level": "info", "event": "FAISS retriever loaded successfully"}

@@ -1,0 +1,170 @@
+{"timestamp": "2025-11-26T15:27:08.578960Z", "level": "info", "event": "Running in LOCAL mode: .env loaded"}
+{"timestamp": "2025-11-26T15:27:08.580128Z", "level": "info", "event": "YAML config loaded"}
+{"session_id": "session_20251126_162708_ad1ed0ae", "temp_dir": "data/session_20251126_162708_ad1ed0ae", "faiss_dir": "faiss_index/session_20251126_162708_ad1ed0ae", "sessionized": true, "timestamp": "2025-11-26T15:27:08.580316Z", "level": "info", "event": "ChatIngestor initialized"}
+{"uploaded": "The 2025 AI Engineering Report.txt", "saved_as": "data/session_20251126_162708_ad1ed0ae/daf6b5a1.txt", "timestamp": "2025-11-26T15:27:08.580524Z", "level": "info", "event": "File saved for ingestion"}
+{"count": 1, "timestamp": "2025-11-26T15:27:08.580631Z", "level": "info", "event": "Documents loaded"}
+{"chunks": 11, "chunk_size": 1000, "overlap": 200, "timestamp": "2025-11-26T15:27:08.580848Z", "level": "info", "event": "Documents split"}
+{"model": "sentence-transformers/paraphrase-albert-small-v2", "timestamp": "2025-11-26T15:27:08.580925Z", "level": "info", "event": "Loading embedding model"}
+Load pretrained SentenceTransformer: sentence-transformers/paraphrase-albert-small-v2
+Loading faiss with AVX2 support.
+Successfully loaded faiss with AVX2 support.
+{"added": 1, "index": "faiss_index/session_20251126_162708_ad1ed0ae", "timestamp": "2025-11-26T15:27:13.171516Z", "level": "info", "event": "FAISS index updated"}
+{"k": 5, "fetch_k": 20, "lambda_mult": 0.5, "timestamp": "2025-11-26T15:27:13.171613Z", "level": "info", "event": "Using MMR search"}
+{"timestamp": "2025-11-26T15:27:31.335571Z", "level": "info", "event": "Running in LOCAL mode: .env loaded"}
+{"timestamp": "2025-11-26T15:27:31.336926Z", "level": "info", "event": "YAML config loaded"}
+{"session_id": "session_20251126_162731_8d1e783f", "temp_dir": "data/session_20251126_162731_8d1e783f", "faiss_dir": "faiss_index/session_20251126_162731_8d1e783f", "sessionized": true, "timestamp": "2025-11-26T15:27:31.337145Z", "level": "info", "event": "ChatIngestor initialized"}
+{"uploaded": "agentic-ai-1.txt", "saved_as": "data/session_20251126_162731_8d1e783f/1049bcd7.txt", "timestamp": "2025-11-26T15:27:31.337274Z", "level": "info", "event": "File saved for ingestion"}
+{"count": 1, "timestamp": "2025-11-26T15:27:31.337364Z", "level": "info", "event": "Documents loaded"}
+{"chunks": 4, "chunk_size": 1000, "overlap": 200, "timestamp": "2025-11-26T15:27:31.337477Z", "level": "info", "event": "Documents split"}
+{"model": "sentence-transformers/paraphrase-albert-small-v2", "timestamp": "2025-11-26T15:27:31.337555Z", "level": "info", "event": "Loading embedding model"}
+Load pretrained SentenceTransformer: sentence-transformers/paraphrase-albert-small-v2
+{"added": 1, "index": "faiss_index/session_20251126_162731_8d1e783f", "timestamp": "2025-11-26T15:27:33.448023Z", "level": "info", "event": "FAISS index updated"}
+{"k": 5, "fetch_k": 20, "lambda_mult": 0.5, "timestamp": "2025-11-26T15:27:33.448121Z", "level": "info", "event": "Using MMR search"}
+{"timestamp": "2025-11-26T15:27:54.184405Z", "level": "info", "event": "Running in LOCAL mode: .env loaded"}
+{"timestamp": "2025-11-26T15:27:54.185519Z", "level": "info", "event": "YAML config loaded"}
+{"provider": "HuggingFaceH4", "model": "HuggingFaceH4/zephyr-7b-beta", "timestamp": "2025-11-26T15:27:54.185593Z", "level": "info", "event": "Loading LLM"}
+{"session_id": "session_20251126_162731_8d1e783f", "timestamp": "2025-11-26T15:27:57.029153Z", "level": "info", "event": "LLM loaded successfully"}
+{"session_id": "session_20251126_162731_8d1e783f", "timestamp": "2025-11-26T15:27:57.029251Z", "level": "info", "event": "ConversationalRAG initialized"}
+{"timestamp": "2025-11-26T15:27:57.029923Z", "level": "info", "event": "Running in LOCAL mode: .env loaded"}
+{"timestamp": "2025-11-26T15:27:57.030918Z", "level": "info", "event": "YAML config loaded"}
+{"model": "sentence-transformers/paraphrase-albert-small-v2", "timestamp": "2025-11-26T15:27:57.030973Z", "level": "info", "event": "Loading embedding model"}
+Load pretrained SentenceTransformer: sentence-transformers/paraphrase-albert-small-v2
+{"session_id": "session_20251126_162731_8d1e783f", "timestamp": "2025-11-26T15:27:59.141246Z", "level": "info", "event": "LCEL graph built successfully"}
+{"index_path": "faiss_index/session_20251126_162731_8d1e783f", "index_name": "index", "search_type": "mmr", "k": 5, "fetch_k": 20, "lambda_mult": 0.5, "session_id": "session_20251126_162731_8d1e783f", "timestamp": "2025-11-26T15:27:59.141358Z", "level": "info", "event": "FAISS retriever loaded successfully"}
+{"session_id": "session_20251126_162731_8d1e783f", "user_input": "tell me about agentic ai", "answer_preview": "System: Answer the question based only on this context:\n\nUnderstanding Agentic AI \nAgentic AI refers to a new paradigm in artificial intelligence wher", "timestamp": "2025-11-26T15:28:12.665751Z", "level": "info", "event": "Chain invoked successfully"}
+{"timestamp": "2025-11-26T15:30:09.543907Z", "level": "info", "event": "Running in LOCAL mode: .env loaded"}
+{"timestamp": "2025-11-26T15:30:09.545007Z", "level": "info", "event": "YAML config loaded"}
+{"provider": "HuggingFaceH4", "model": "HuggingFaceH4/zephyr-7b-beta", "timestamp": "2025-11-26T15:30:09.545089Z", "level": "info", "event": "Loading LLM"}
+{"session_id": "session_20251126_162731_8d1e783f", "timestamp": "2025-11-26T15:30:11.807508Z", "level": "info", "event": "LLM loaded successfully"}
+{"session_id": "session_20251126_162731_8d1e783f", "timestamp": "2025-11-26T15:30:11.807626Z", "level": "info", "event": "ConversationalRAG initialized"}
+{"timestamp": "2025-11-26T15:30:11.808274Z", "level": "info", "event": "Running in LOCAL mode: .env loaded"}
+{"timestamp": "2025-11-26T15:30:11.809322Z", "level": "info", "event": "YAML config loaded"}
+{"model": "sentence-transformers/paraphrase-albert-small-v2", "timestamp": "2025-11-26T15:30:11.809377Z", "level": "info", "event": "Loading embedding model"}
+Load pretrained SentenceTransformer: sentence-transformers/paraphrase-albert-small-v2
+{"session_id": "session_20251126_162731_8d1e783f", "timestamp": "2025-11-26T15:30:14.271322Z", "level": "info", "event": "LCEL graph built successfully"}
+{"index_path": "faiss_index/session_20251126_162731_8d1e783f", "index_name": "index", "search_type": "mmr", "k": 5, "fetch_k": 20, "lambda_mult": 0.5, "session_id": "session_20251126_162731_8d1e783f", "timestamp": "2025-11-26T15:30:14.271456Z", "level": "info", "event": "FAISS retriever loaded successfully"}
+{"error": "Input length of input_ids is 1003, but `max_length` is set to 1000. This can lead to unexpected behavior. You should consider increasing `max_length` or, better yet, setting `max_new_tokens`.", "timestamp": "2025-11-26T15:30:15.853413Z", "level": "error", "event": "Failed to invoke ConversationalRAG"}
+{"timestamp": "2025-11-26T15:31:08.441686Z", "level": "info", "event": "Running in LOCAL mode: .env loaded"}
+{"timestamp": "2025-11-26T15:31:08.442745Z", "level": "info", "event": "YAML config loaded"}
+{"session_id": "session_20251126_163108_30c7a8d6", "temp_dir": "data/session_20251126_163108_30c7a8d6", "faiss_dir": "faiss_index/session_20251126_163108_30c7a8d6", "sessionized": true, "timestamp": "2025-11-26T15:31:08.442938Z", "level": "info", "event": "ChatIngestor initialized"}
+{"uploaded": "agentic-ai-1.txt", "saved_as": "data/session_20251126_163108_30c7a8d6/2de423b0.txt", "timestamp": "2025-11-26T15:31:08.443059Z", "level": "info", "event": "File saved for ingestion"}
+{"count": 1, "timestamp": "2025-11-26T15:31:08.443141Z", "level": "info", "event": "Documents loaded"}
+{"chunks": 4, "chunk_size": 1000, "overlap": 200, "timestamp": "2025-11-26T15:31:08.443250Z", "level": "info", "event": "Documents split"}
+{"model": "sentence-transformers/paraphrase-albert-small-v2", "timestamp": "2025-11-26T15:31:08.443315Z", "level": "info", "event": "Loading embedding model"}
+Load pretrained SentenceTransformer: sentence-transformers/paraphrase-albert-small-v2
+{"added": 1, "index": "faiss_index/session_20251126_163108_30c7a8d6", "timestamp": "2025-11-26T15:31:10.515621Z", "level": "info", "event": "FAISS index updated"}
+{"k": 5, "fetch_k": 20, "lambda_mult": 0.5, "timestamp": "2025-11-26T15:31:10.515713Z", "level": "info", "event": "Using MMR search"}
+{"timestamp": "2025-11-26T15:31:29.041772Z", "level": "info", "event": "Running in LOCAL mode: .env loaded"}
+{"timestamp": "2025-11-26T15:31:29.042819Z", "level": "info", "event": "YAML config loaded"}
+{"provider": "HuggingFaceH4", "model": "HuggingFaceH4/zephyr-7b-beta", "timestamp": "2025-11-26T15:31:29.042892Z", "level": "info", "event": "Loading LLM"}
+{"session_id": "session_20251126_163108_30c7a8d6", "timestamp": "2025-11-26T15:31:31.264091Z", "level": "info", "event": "LLM loaded successfully"}
+{"session_id": "session_20251126_163108_30c7a8d6", "timestamp": "2025-11-26T15:31:31.264191Z", "level": "info", "event": "ConversationalRAG initialized"}
+{"timestamp": "2025-11-26T15:31:31.264854Z", "level": "info", "event": "Running in LOCAL mode: .env loaded"}
+{"timestamp": "2025-11-26T15:31:31.265826Z", "level": "info", "event": "YAML config loaded"}
+{"model": "sentence-transformers/paraphrase-albert-small-v2", "timestamp": "2025-11-26T15:31:31.265883Z", "level": "info", "event": "Loading embedding model"}
+Load pretrained SentenceTransformer: sentence-transformers/paraphrase-albert-small-v2
+{"session_id": "session_20251126_163108_30c7a8d6", "timestamp": "2025-11-26T15:31:33.574055Z", "level": "info", "event": "LCEL graph built successfully"}
+{"index_path": "faiss_index/session_20251126_163108_30c7a8d6", "index_name": "index", "search_type": "mmr", "k": 5, "fetch_k": 20, "lambda_mult": 0.5, "session_id": "session_20251126_163108_30c7a8d6", "timestamp": "2025-11-26T15:31:33.574191Z", "level": "info", "event": "FAISS retriever loaded successfully"}
+{"session_id": "session_20251126_163108_30c7a8d6", "user_input": "applications of agentic AI", "answer_preview": "System: Answer the question based only on this context:\n\nPotential Applications of Agentic AI The potential applications of agentic AI are vast and sp", "timestamp": "2025-11-26T15:31:47.588585Z", "level": "info", "event": "Chain invoked successfully"}
+{"timestamp": "2025-11-26T15:32:33.875981Z", "level": "info", "event": "Running in LOCAL mode: .env loaded"}
+{"timestamp": "2025-11-26T15:32:33.877090Z", "level": "info", "event": "YAML config loaded"}
+{"provider": "HuggingFaceH4", "model": "HuggingFaceH4/zephyr-7b-beta", "timestamp": "2025-11-26T15:32:33.877167Z", "level": "info", "event": "Loading LLM"}
+{"session_id": "session_20251126_163108_30c7a8d6", "timestamp": "2025-11-26T15:32:36.117729Z", "level": "info", "event": "LLM loaded successfully"}
+{"session_id": "session_20251126_163108_30c7a8d6", "timestamp": "2025-11-26T15:32:36.117835Z", "level": "info", "event": "ConversationalRAG initialized"}
+{"timestamp": "2025-11-26T15:32:36.118635Z", "level": "info", "event": "Running in LOCAL mode: .env loaded"}
+{"timestamp": "2025-11-26T15:32:36.119740Z", "level": "info", "event": "YAML config loaded"}
+{"model": "sentence-transformers/paraphrase-albert-small-v2", "timestamp": "2025-11-26T15:32:36.119799Z", "level": "info", "event": "Loading embedding model"}
+Load pretrained SentenceTransformer: sentence-transformers/paraphrase-albert-small-v2
+{"session_id": "session_20251126_163108_30c7a8d6", "timestamp": "2025-11-26T15:32:38.098981Z", "level": "info", "event": "LCEL graph built successfully"}
+{"index_path": "faiss_index/session_20251126_163108_30c7a8d6", "index_name": "index", "search_type": "mmr", "k": 5, "fetch_k": 20, "lambda_mult": 0.5, "session_id": "session_20251126_163108_30c7a8d6", "timestamp": "2025-11-26T15:32:38.099231Z", "level": "info", "event": "FAISS retriever loaded successfully"}
+{"session_id": "session_20251126_163108_30c7a8d6", "user_input": "tell me about agentic ai", "answer_preview": "System: Answer the question based only on this context:\n\n-Perception: They can interpret information from their environment to inform their decisions.", "timestamp": "2025-11-26T15:33:07.604555Z", "level": "info", "event": "Chain invoked successfully"}
+{"timestamp": "2025-11-26T15:34:16.713973Z", "level": "info", "event": "Running in LOCAL mode: .env loaded"}
+{"timestamp": "2025-11-26T15:34:16.715481Z", "level": "info", "event": "YAML config loaded"}
+{"provider": "HuggingFaceH4", "model": "HuggingFaceH4/zephyr-7b-beta", "timestamp": "2025-11-26T15:34:16.715578Z", "level": "info", "event": "Loading LLM"}
+{"session_id": "session_20251126_163108_30c7a8d6", "timestamp": "2025-11-26T15:34:19.097798Z", "level": "info", "event": "LLM loaded successfully"}
+{"session_id": "session_20251126_163108_30c7a8d6", "timestamp": "2025-11-26T15:34:19.097915Z", "level": "info", "event": "ConversationalRAG initialized"}
+{"timestamp": "2025-11-26T15:34:19.098564Z", "level": "info", "event": "Running in LOCAL mode: .env loaded"}
+{"timestamp": "2025-11-26T15:34:19.099573Z", "level": "info", "event": "YAML config loaded"}
+{"model": "sentence-transformers/paraphrase-albert-small-v2", "timestamp": "2025-11-26T15:34:19.099630Z", "level": "info", "event": "Loading embedding model"}
+Load pretrained SentenceTransformer: sentence-transformers/paraphrase-albert-small-v2
+{"session_id": "session_20251126_163108_30c7a8d6", "timestamp": "2025-11-26T15:34:21.446229Z", "level": "info", "event": "LCEL graph built successfully"}
+{"index_path": "faiss_index/session_20251126_163108_30c7a8d6", "index_name": "index", "search_type": "mmr", "k": 5, "fetch_k": 20, "lambda_mult": 0.5, "session_id": "session_20251126_163108_30c7a8d6", "timestamp": "2025-11-26T15:34:21.446344Z", "level": "info", "event": "FAISS retriever loaded successfully"}
+{"error": "Input length of input_ids is 1011, but `max_length` is set to 1000. This can lead to unexpected behavior. You should consider increasing `max_length` or, better yet, setting `max_new_tokens`.", "timestamp": "2025-11-26T15:34:31.520944Z", "level": "error", "event": "Failed to invoke ConversationalRAG"}
+{"timestamp": "2025-11-26T15:35:09.906063Z", "level": "info", "event": "Running in LOCAL mode: .env loaded"}
+{"timestamp": "2025-11-26T15:35:09.909495Z", "level": "info", "event": "YAML config loaded"}
+{"provider": "HuggingFaceH4", "model": "HuggingFaceH4/zephyr-7b-beta", "timestamp": "2025-11-26T15:35:09.909722Z", "level": "info", "event": "Loading LLM"}
+{"session_id": "session_20251126_163108_30c7a8d6", "timestamp": "2025-11-26T15:35:12.217346Z", "level": "info", "event": "LLM loaded successfully"}
+{"session_id": "session_20251126_163108_30c7a8d6", "timestamp": "2025-11-26T15:35:12.217474Z", "level": "info", "event": "ConversationalRAG initialized"}
+{"timestamp": "2025-11-26T15:35:12.218134Z", "level": "info", "event": "Running in LOCAL mode: .env loaded"}
+{"timestamp": "2025-11-26T15:35:12.219187Z", "level": "info", "event": "YAML config loaded"}
+{"model": "sentence-transformers/paraphrase-albert-small-v2", "timestamp": "2025-11-26T15:35:12.219246Z", "level": "info", "event": "Loading embedding model"}
+Load pretrained SentenceTransformer: sentence-transformers/paraphrase-albert-small-v2
+{"session_id": "session_20251126_163108_30c7a8d6", "timestamp": "2025-11-26T15:35:14.193875Z", "level": "info", "event": "LCEL graph built successfully"}
+{"index_path": "faiss_index/session_20251126_163108_30c7a8d6", "index_name": "index", "search_type": "mmr", "k": 5, "fetch_k": 20, "lambda_mult": 0.5, "session_id": "session_20251126_163108_30c7a8d6", "timestamp": "2025-11-26T15:35:14.194019Z", "level": "info", "event": "FAISS retriever loaded successfully"}
+{"error": "Input length of input_ids is 1011, but `max_length` is set to 1000. This can lead to unexpected behavior. You should consider increasing `max_length` or, better yet, setting `max_new_tokens`.", "timestamp": "2025-11-26T15:35:24.264471Z", "level": "error", "event": "Failed to invoke ConversationalRAG"}
+{"timestamp": "2025-11-26T15:38:09.343335Z", "level": "info", "event": "Running in LOCAL mode: .env loaded"}
+{"timestamp": "2025-11-26T15:38:09.344431Z", "level": "info", "event": "YAML config loaded"}
+{"session_id": "session_20251126_163809_0a17e54e", "temp_dir": "data/session_20251126_163809_0a17e54e", "faiss_dir": "faiss_index/session_20251126_163809_0a17e54e", "sessionized": true, "timestamp": "2025-11-26T15:38:09.344618Z", "level": "info", "event": "ChatIngestor initialized"}
+{"uploaded": "agentic-ai-1.txt", "saved_as": "data/session_20251126_163809_0a17e54e/718db56d.txt", "timestamp": "2025-11-26T15:38:09.344741Z", "level": "info", "event": "File saved for ingestion"}
+{"count": 1, "timestamp": "2025-11-26T15:38:09.344824Z", "level": "info", "event": "Documents loaded"}
+{"chunks": 4, "chunk_size": 1000, "overlap": 200, "timestamp": "2025-11-26T15:38:09.344930Z", "level": "info", "event": "Documents split"}
+{"model": "sentence-transformers/paraphrase-albert-small-v2", "timestamp": "2025-11-26T15:38:09.344998Z", "level": "info", "event": "Loading embedding model"}
+Load pretrained SentenceTransformer: sentence-transformers/paraphrase-albert-small-v2
+{"added": 1, "index": "faiss_index/session_20251126_163809_0a17e54e", "timestamp": "2025-11-26T15:38:11.783844Z", "level": "info", "event": "FAISS index updated"}
+{"k": 5, "fetch_k": 20, "lambda_mult": 0.5, "timestamp": "2025-11-26T15:38:11.783933Z", "level": "info", "event": "Using MMR search"}
+{"timestamp": "2025-11-26T15:38:56.824620Z", "level": "info", "event": "Running in LOCAL mode: .env loaded"}
+{"timestamp": "2025-11-26T15:38:56.825653Z", "level": "info", "event": "YAML config loaded"}
+{"session_id": "session_20251126_163856_ea99330e", "temp_dir": "data/session_20251126_163856_ea99330e", "faiss_dir": "faiss_index/session_20251126_163856_ea99330e", "sessionized": true, "timestamp": "2025-11-26T15:38:56.825831Z", "level": "info", "event": "ChatIngestor initialized"}
+{"uploaded": "agentic-ai-1.txt", "saved_as": "data/session_20251126_163856_ea99330e/deec3b51.txt", "timestamp": "2025-11-26T15:38:56.825943Z", "level": "info", "event": "File saved for ingestion"}
+{"count": 1, "timestamp": "2025-11-26T15:38:56.826022Z", "level": "info", "event": "Documents loaded"}
+{"chunks": 4, "chunk_size": 1000, "overlap": 200, "timestamp": "2025-11-26T15:38:56.826121Z", "level": "info", "event": "Documents split"}
+{"model": "sentence-transformers/paraphrase-albert-small-v2", "timestamp": "2025-11-26T15:38:56.826182Z", "level": "info", "event": "Loading embedding model"}
+Load pretrained SentenceTransformer: sentence-transformers/paraphrase-albert-small-v2
+{"added": 1, "index": "faiss_index/session_20251126_163856_ea99330e", "timestamp": "2025-11-26T15:38:58.882484Z", "level": "info", "event": "FAISS index updated"}
+{"k": 5, "fetch_k": 20, "lambda_mult": 0.5, "timestamp": "2025-11-26T15:38:58.882577Z", "level": "info", "event": "Using MMR search"}
+{"timestamp": "2025-11-26T15:39:04.675921Z", "level": "info", "event": "Running in LOCAL mode: .env loaded"}
+{"timestamp": "2025-11-26T15:39:04.676959Z", "level": "info", "event": "YAML config loaded"}
+{"session_id": "session_20251126_163904_8b8c367c", "temp_dir": "data/session_20251126_163904_8b8c367c", "faiss_dir": "faiss_index/session_20251126_163904_8b8c367c", "sessionized": true, "timestamp": "2025-11-26T15:39:04.677135Z", "level": "info", "event": "ChatIngestor initialized"}
+{"uploaded": "agentic-ai-1.txt", "saved_as": "data/session_20251126_163904_8b8c367c/b924168c.txt", "timestamp": "2025-11-26T15:39:04.677251Z", "level": "info", "event": "File saved for ingestion"}
+{"count": 1, "timestamp": "2025-11-26T15:39:04.677326Z", "level": "info", "event": "Documents loaded"}
+{"chunks": 4, "chunk_size": 1000, "overlap": 200, "timestamp": "2025-11-26T15:39:04.677427Z", "level": "info", "event": "Documents split"}
+{"model": "sentence-transformers/paraphrase-albert-small-v2", "timestamp": "2025-11-26T15:39:04.677489Z", "level": "info", "event": "Loading embedding model"}
+Load pretrained SentenceTransformer: sentence-transformers/paraphrase-albert-small-v2
+{"added": 1, "index": "faiss_index/session_20251126_163904_8b8c367c", "timestamp": "2025-11-26T15:39:06.793375Z", "level": "info", "event": "FAISS index updated"}
+{"k": 5, "fetch_k": 20, "lambda_mult": 0.5, "timestamp": "2025-11-26T15:39:06.793578Z", "level": "info", "event": "Using MMR search"}
+{"timestamp": "2025-11-26T15:39:12.962792Z", "level": "info", "event": "Running in LOCAL mode: .env loaded"}
+{"timestamp": "2025-11-26T15:39:12.963864Z", "level": "info", "event": "YAML config loaded"}
+{"provider": "HuggingFaceH4", "model": "HuggingFaceH4/zephyr-7b-beta", "timestamp": "2025-11-26T15:39:12.963948Z", "level": "info", "event": "Loading LLM"}
+{"session_id": "session_20251126_163904_8b8c367c", "timestamp": "2025-11-26T15:39:15.376488Z", "level": "info", "event": "LLM loaded successfully"}
+{"session_id": "session_20251126_163904_8b8c367c", "timestamp": "2025-11-26T15:39:15.376586Z", "level": "info", "event": "ConversationalRAG initialized"}
+{"timestamp": "2025-11-26T15:39:15.377276Z", "level": "info", "event": "Running in LOCAL mode: .env loaded"}
+{"timestamp": "2025-11-26T15:39:15.378304Z", "level": "info", "event": "YAML config loaded"}
+{"model": "sentence-transformers/paraphrase-albert-small-v2", "timestamp": "2025-11-26T15:39:15.378360Z", "level": "info", "event": "Loading embedding model"}
+Load pretrained SentenceTransformer: sentence-transformers/paraphrase-albert-small-v2
+{"session_id": "session_20251126_163904_8b8c367c", "timestamp": "2025-11-26T15:39:17.387593Z", "level": "info", "event": "LCEL graph built successfully"}
+{"index_path": "faiss_index/session_20251126_163904_8b8c367c", "index_name": "index", "search_type": "mmr", "k": 5, "fetch_k": 20, "lambda_mult": 0.5, "session_id": "session_20251126_163904_8b8c367c", "timestamp": "2025-11-26T15:39:17.387707Z", "level": "info", "event": "FAISS retriever loaded successfully"}
+{"session_id": "session_20251126_163904_8b8c367c", "user_input": "what are the potential applications of agentic ai ?", "answer_preview": "System: Answer the question based only on this context:\n\nPotential Applications of Agentic AI The potential applications of agentic AI are vast and sp", "timestamp": "2025-11-26T15:39:30.452585Z", "level": "info", "event": "Chain invoked successfully"}
+{"timestamp": "2025-11-26T15:46:18.268987Z", "level": "info", "event": "Running in LOCAL mode: .env loaded"}
+{"timestamp": "2025-11-26T15:46:18.270013Z", "level": "info", "event": "YAML config loaded"}
+{"provider": "HuggingFaceH4", "model": "HuggingFaceH4/zephyr-7b-beta", "timestamp": "2025-11-26T15:46:18.270083Z", "level": "info", "event": "Loading LLM"}
+{"session_id": "session_20251126_163904_8b8c367c", "timestamp": "2025-11-26T15:46:20.507830Z", "level": "info", "event": "LLM loaded successfully"}
+{"session_id": "session_20251126_163904_8b8c367c", "timestamp": "2025-11-26T15:46:20.507929Z", "level": "info", "event": "ConversationalRAG initialized"}
+{"timestamp": "2025-11-26T15:46:20.508530Z", "level": "info", "event": "Running in LOCAL mode: .env loaded"}
+{"timestamp": "2025-11-26T15:46:20.509517Z", "level": "info", "event": "YAML config loaded"}
+{"model": "sentence-transformers/paraphrase-albert-small-v2", "timestamp": "2025-11-26T15:46:20.509569Z", "level": "info", "event": "Loading embedding model"}
+Load pretrained SentenceTransformer: sentence-transformers/paraphrase-albert-small-v2
+{"session_id": "session_20251126_163904_8b8c367c", "timestamp": "2025-11-26T15:46:22.747722Z", "level": "info", "event": "LCEL graph built successfully"}
+{"index_path": "faiss_index/session_20251126_163904_8b8c367c", "index_name": "index", "search_type": "mmr", "k": 5, "fetch_k": 20, "lambda_mult": 0.5, "session_id": "session_20251126_163904_8b8c367c", "timestamp": "2025-11-26T15:46:22.747839Z", "level": "info", "event": "FAISS retriever loaded successfully"}
+{"error": "Input length of input_ids is 1012, but `max_length` is set to 1000. This can lead to unexpected behavior. You should consider increasing `max_length` or, better yet, setting `max_new_tokens`.", "timestamp": "2025-11-26T15:46:55.575138Z", "level": "error", "event": "Failed to invoke ConversationalRAG"}
+{"timestamp": "2025-11-26T15:47:45.654674Z", "level": "info", "event": "Running in LOCAL mode: .env loaded"}
+{"timestamp": "2025-11-26T15:47:45.655737Z", "level": "info", "event": "YAML config loaded"}
+{"provider": "HuggingFaceH4", "model": "HuggingFaceH4/zephyr-7b-beta", "timestamp": "2025-11-26T15:47:45.655808Z", "level": "info", "event": "Loading LLM"}
+{"session_id": "session_20251126_163904_8b8c367c", "timestamp": "2025-11-26T15:47:48.369109Z", "level": "info", "event": "LLM loaded successfully"}
+{"session_id": "session_20251126_163904_8b8c367c", "timestamp": "2025-11-26T15:47:48.369207Z", "level": "info", "event": "ConversationalRAG initialized"}
+{"timestamp": "2025-11-26T15:47:48.369825Z", "level": "info", "event": "Running in LOCAL mode: .env loaded"}
+{"timestamp": "2025-11-26T15:47:48.370841Z", "level": "info", "event": "YAML config loaded"}
+{"model": "sentence-transformers/paraphrase-albert-small-v2", "timestamp": "2025-11-26T15:47:48.370897Z", "level": "info", "event": "Loading embedding model"}
+Load pretrained SentenceTransformer: sentence-transformers/paraphrase-albert-small-v2
+{"session_id": "session_20251126_163904_8b8c367c", "timestamp": "2025-11-26T15:47:50.214265Z", "level": "info", "event": "LCEL graph built successfully"}
+{"index_path": "faiss_index/session_20251126_163904_8b8c367c", "index_name": "index", "search_type": "mmr", "k": 5, "fetch_k": 20, "lambda_mult": 0.5, "session_id": "session_20251126_163904_8b8c367c", "timestamp": "2025-11-26T15:47:50.214396Z", "level": "info", "event": "FAISS retriever loaded successfully"}
+{"error": "Input length of input_ids is 1012, but `max_length` is set to 1000. This can lead to unexpected behavior. You should consider increasing `max_length` or, better yet, setting `max_new_tokens`.", "timestamp": "2025-11-26T15:48:23.125150Z", "level": "error", "event": "Failed to invoke ConversationalRAG"}

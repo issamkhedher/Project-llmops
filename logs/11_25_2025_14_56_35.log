@@ -1,0 +1,24 @@
+{"timestamp": "2025-11-25T14:01:15.137135Z", "level": "info", "event": "Running in LOCAL mode: .env loaded"}
+{"timestamp": "2025-11-25T14:01:15.140985Z", "level": "info", "event": "YAML config loaded"}
+{"session_id": "session_20251125_150115_64b2a9e2", "temp_dir": "data/session_20251125_150115_64b2a9e2", "faiss_dir": "faiss_index/session_20251125_150115_64b2a9e2", "sessionized": true, "timestamp": "2025-11-25T14:01:15.141504Z", "level": "info", "event": "ChatIngestor initialized"}
+{"uploaded": "agentic-ai-1.txt", "saved_as": "data/session_20251125_150115_64b2a9e2/96367fd3.txt", "timestamp": "2025-11-25T14:01:15.142092Z", "level": "info", "event": "File saved for ingestion"}
+{"count": 1, "timestamp": "2025-11-25T14:01:15.142382Z", "level": "info", "event": "Documents loaded"}
+{"chunks": 4, "chunk_size": 1000, "overlap": 200, "timestamp": "2025-11-25T14:01:15.142919Z", "level": "info", "event": "Documents split"}
+{"model": "sentence-transformers/paraphrase-albert-small-v2", "timestamp": "2025-11-25T14:01:15.143172Z", "level": "info", "event": "Loading embedding model"}
+Load pretrained SentenceTransformer: sentence-transformers/paraphrase-albert-small-v2
+Loading faiss with AVX2 support.
+Successfully loaded faiss with AVX2 support.
+{"added": 1, "index": "faiss_index/session_20251125_150115_64b2a9e2", "timestamp": "2025-11-25T14:01:17.877609Z", "level": "info", "event": "FAISS index updated"}
+{"k": 5, "fetch_k": 20, "lambda_mult": 0.5, "timestamp": "2025-11-25T14:01:17.877888Z", "level": "info", "event": "Using MMR search"}
+{"timestamp": "2025-11-25T14:04:23.847020Z", "level": "info", "event": "Running in LOCAL mode: .env loaded"}
+{"timestamp": "2025-11-25T14:04:23.849415Z", "level": "info", "event": "YAML config loaded"}
+{"provider": "HuggingFaceH4", "model": "HuggingFaceH4/zephyr-7b-beta", "timestamp": "2025-11-25T14:04:23.849558Z", "level": "info", "event": "Loading LLM"}
+{"session_id": "session_20251125_150115_64b2a9e2", "timestamp": "2025-11-25T14:04:24.977529Z", "level": "info", "event": "LLM loaded successfully"}
+{"session_id": "session_20251125_150115_64b2a9e2", "timestamp": "2025-11-25T14:04:24.977703Z", "level": "info", "event": "ConversationalRAG initialized"}
+{"timestamp": "2025-11-25T14:04:24.978467Z", "level": "info", "event": "Running in LOCAL mode: .env loaded"}
+{"timestamp": "2025-11-25T14:04:24.980711Z", "level": "info", "event": "YAML config loaded"}
+{"model": "sentence-transformers/paraphrase-albert-small-v2", "timestamp": "2025-11-25T14:04:24.980825Z", "level": "info", "event": "Loading embedding model"}
+Load pretrained SentenceTransformer: sentence-transformers/paraphrase-albert-small-v2
+{"session_id": "session_20251125_150115_64b2a9e2", "timestamp": "2025-11-25T14:04:27.026755Z", "level": "info", "event": "LCEL graph built successfully"}
+{"index_path": "faiss_index/session_20251125_150115_64b2a9e2", "index_name": "index", "search_type": "mmr", "k": 5, "fetch_k": 20, "lambda_mult": 0.5, "session_id": "session_20251125_150115_64b2a9e2", "timestamp": "2025-11-25T14:04:27.026941Z", "level": "info", "event": "FAISS retriever loaded successfully"}
+{"error": "Input length of input_ids is 876, but `max_length` is set to 512. This can lead to unexpected behavior. You should consider increasing `max_length` or, better yet, setting `max_new_tokens`.", "timestamp": "2025-11-25T14:05:28.431455Z", "level": "error", "event": "Failed to invoke ConversationalRAG"}

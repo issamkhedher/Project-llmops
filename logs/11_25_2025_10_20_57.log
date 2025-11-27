@@ -1,0 +1,18 @@
+{"timestamp": "2025-11-25T09:21:04.297711Z", "level": "info", "event": "Running in LOCAL mode: .env loaded"}
+{"timestamp": "2025-11-25T09:21:04.310129Z", "level": "info", "event": "YAML config loaded"}
+{"session_id": "session_20251125_102104_528aa279", "temp_dir": "data/session_20251125_102104_528aa279", "faiss_dir": "faiss_index/session_20251125_102104_528aa279", "sessionized": true, "timestamp": "2025-11-25T09:21:04.310740Z", "level": "info", "event": "ChatIngestor initialized"}
+{"uploaded": "./data/agentic-ai-1.txt", "saved_as": "data/session_20251125_102104_528aa279/de9b8ab5.txt", "timestamp": "2025-11-25T09:21:04.311340Z", "level": "info", "event": "File saved for ingestion"}
+{"count": 1, "timestamp": "2025-11-25T09:21:04.311609Z", "level": "info", "event": "Documents loaded"}
+{"chunks": 19, "chunk_size": 200, "overlap": 20, "timestamp": "2025-11-25T09:21:04.312725Z", "level": "info", "event": "Documents split"}
+{"model": "sentence-transformers/paraphrase-albert-small-v2", "timestamp": "2025-11-25T09:21:04.312960Z", "level": "info", "event": "Loading embedding model"}
+Load pretrained SentenceTransformer: sentence-transformers/paraphrase-albert-small-v2
+Loading faiss with AVX2 support.
+Successfully loaded faiss with AVX2 support.
+{"added": 1, "index": "faiss_index/session_20251125_102104_528aa279", "timestamp": "2025-11-25T09:21:07.090558Z", "level": "info", "event": "FAISS index updated"}
+{"k": 5, "fetch_k": 20, "lambda_mult": 0.5, "timestamp": "2025-11-25T09:21:07.090834Z", "level": "info", "event": "Using MMR search"}
+{"timestamp": "2025-11-25T09:21:07.092566Z", "level": "info", "event": "Running in LOCAL mode: .env loaded"}
+{"timestamp": "2025-11-25T09:21:07.096856Z", "level": "info", "event": "YAML config loaded"}
+{"provider": "HuggingFaceH4", "model": "HuggingFaceH4/zephyr-7b-beta", "timestamp": "2025-11-25T09:21:07.097136Z", "level": "info", "event": "Loading LLM"}
+{"provider": "HuggingFaceH4", "timestamp": "2025-11-25T09:21:07.097323Z", "level": "error", "event": "Unsupported LLM provider"}
+{"error": "Unsupported LLM provider: HuggingFaceH4", "timestamp": "2025-11-25T09:21:07.097524Z", "level": "error", "event": "Failed to load LLM"}
+{"error": "Error in [/home/issam/PycharmProjects/Project-llmops/multi_doc_chat/utils/model_loader.py] at line [88] | Message: LLM loading error in ConversationalRAG\nTraceback:\nTraceback (most recent call last):\n  File \"/home/issam/PycharmProjects/Project-llmops/multi_doc_chat/src/document_chat/retrieval.py\", line 153, in _load_llm\n    llm = ModelLoader().load_llm()\n  File \"/home/issam/PycharmProjects/Project-llmops/multi_doc_chat/utils/model_loader.py\", line 88, in load_llm\n    raise ValueError(f\"Unsupported LLM provider: {provider}\")\nValueError: Unsupported LLM provider: HuggingFaceH4\n", "timestamp": "2025-11-25T09:21:07.098297Z", "level": "error", "event": "Failed to initialize ConversationalRAG"}
