@@ -57,7 +57,8 @@ def test_document_ingestion_and_rag():
 
         session_id = ci.session_id
         index_dir = os.path.join("faiss_index", session_id)
-
+        print("(((((((((((((((((((((((((((((((((((((())))))))))))))))))))))))))))))))))))))")
+        print(index_dir)
         # Load RAG with MMR search
         rag = ConversationalRAG(session_id=session_id)
         rag.load_retriever_from_faiss(
