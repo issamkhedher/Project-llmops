@@ -76,7 +76,7 @@ class ConversationalRAG:
         """
         try:
             if not os.path.isdir(index_path):
-                raise FileNotFoundError(f"FAISS index directory not found: {index_path}")
+                raise FileNotFoundError(f"{os.getcwd()}FAISS index directory not found: {index_path}")
 
             embeddings = ModelLoader().load_embeddings()
             vectorstore = FAISS.load_local(
